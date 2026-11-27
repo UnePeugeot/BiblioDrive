@@ -14,7 +14,9 @@
         $stmt->bindParam(':adresse', $_POST['Adresse']);
         $stmt->execute();
 
-
+echo "<form action=index.php method=post>"
+echo "<input type=text name=Recherche placeholder=Rechercher un livre>"
+echo "</form>";
 
 
         ?>
