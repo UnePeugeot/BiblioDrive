@@ -5,19 +5,17 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Document</title>
     </head>
-    <body>
-        <?php
-        require_once 'connexion.php';
-        $stmt = $connexion->prepare('INSERT INTO table (nom, prenom, adresse) VALUES (:nom, :prenom, :adresse)');
-        $stmt->bindParam(':nom', $_POST['Nom']);
-        $stmt->bindParam(':prenom', $_POST['Prenom']);
-        $stmt->bindParam(':adresse', $_POST['Adresse']);
-        $stmt->execute();
-
-echo "<form action=index.php method=post>"
-echo "<input type=text name=Recherche placeholder=Rechercher un livre>"
-echo "</form>";
-
+    <body class="bg-dark text-light">
+   
+<nav class="navbar bg-dark container-fluid" data-bs-theme="dark">
+  <div class="container-fluid">
+    <form class="d-flex w-100" role="search" >
+      <input class="form-control " type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+     <?php
 
         ?>
 </body>
