@@ -15,7 +15,5 @@
     </form>
   </div>
 </nav>
-     <?php
 
-        ?>
 </body>
