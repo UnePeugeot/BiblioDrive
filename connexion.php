@@ -1,4 +1,4 @@
-<?php
+!<?php
 try {
   $dns = 'mysql:host=localhost;dbname=BiblioDrive'; // dbname : nom de la base
   $utilisateur = 'root'; // root sur vos postes
