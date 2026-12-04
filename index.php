@@ -3,9 +3,10 @@
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 		<title>BiblioDrive</title>
 	</head>
-	<body>
+	<body class=bg-dark>
 		<div class="container-fluid">
 			<div class="row">
 				<div class="col-sm-9">
@@ -17,7 +18,7 @@
 				</div>
 			</div>
 			<div class="row">
-				<div class="col-sm-9">
+				<div class="col-sm-3">
 					<H1>Les livres les plus populaires</H1>
 					<?php include "carrouselle.php"; ?>
 				</div>
@@ -26,6 +27,5 @@
 				</div>
 			</div>
 		</div>
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>
