@@ -18,11 +18,11 @@
 				</div>
 			</div>
 			<div class="row">
-				<div class="col-sm-3">
-					<H1>Les livres les plus populaires</H1>
+				<div class="col-sm-3 text-light">
+					<H5>Les livres les plus populaires</H5>
 					<?php include "carrouselle.php"; ?>
 				</div>
-				<div class="col-sm-3">
+				<div class="col-sm-3 bg-secondary text-light">
 					formulaire de connexion / profil connecté (include)
 				</div>
 			</div>
