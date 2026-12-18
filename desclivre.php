@@ -1,6 +1,6 @@
 <?php 
 require_once('connexion.php');
-$stmt = $connexion->prepare("SELECT l.titre, l.isbn13, l.anneeparution, l.detail, l.dateajout, l.photo FROM livre l INNER JOIN auteur a ON l.noauteur = a.noauteur;")
+$stmt = $connexion->prepare("SELECT l.titre, l.isbn13, l.anneeparution, l.detail, l.dateajout, l.photo FROM livre l INNER JOIN auteur a ON l.noauteur = a.noauteur;");
 $stmt->setFetchMode(PDO::FETCH_OBJ);
 $stmt->execute();
 $stmt->fetchAll();
